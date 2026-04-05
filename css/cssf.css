@@ -1,0 +1,77 @@
+
+    /* تنسيق الزر وتأثير المرور */
+    .btn-warning {
+        background-color: #ffc107 !important;
+        color: #000 !important;
+        transition: 0.4s;
+    }
+    .btn-warning:hover {
+        background-color: #ffffff !important; /* يتحول للأبيض عند اللمس لشكل جمالي */
+        transform: translateY(-5px);
+    }
+    .hero-section {
+    /* المسار المحلي للصورة */
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                      url('img/restaurant-bg.jpg'); 
+                      
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.img-wrapper {
+       
+        padding: 8px; 
+        border-radius: 10px;
+     
+    }
+    
+   
+
+   
+    @media (max-width: 576px) {
+        .img-wrapper img {
+            height: 200px !important;
+        }
+    }
+    
+   
+
+   
+    @media (max-width: 768px) {
+        .display-2 { font-size: 3rem; }
+        .fs-5 { font-size: 1.1rem !important; }
+    }
+      .hero-section {
+        background-image: 
+                    url('../imges/bg.jpg'); 
+        background-size: cover;
+        background-position: center;
+      
+        min-height: 100vh;
+        width: 100%;
+        display: flex;
+    }
+
+   
+    .btn-warning {
+        background-color: #ffc107 !important;
+        color: #000000 !important;
+        
+    }
+     .custom-input {
+        border: 2px solid #eee;
+        border-radius: 10px;
+        transition: all 0.3s ease-in-out;
+    }
+
+    
+    .custom-input:focus {
+        border-color: #e3f2fd !important; 
+        box-shadow: 0 0 10px rgba(227, 242, 253, 0.8) !important; 
+        outline: none;
+    }
+
+ body { padding-top: 80px; }
+  
+    .nav-link:hover { color: #e3f2fd !important; opacity: 0.8; }
